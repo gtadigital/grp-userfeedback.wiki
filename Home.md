@@ -1,7 +1,10 @@
-# User Guides and Documentation
+# User Guides and Documentation (in the making)
 
 ### Exploring the gta Research Portal Features 
-* [Using Simple Search. Refining and Types](https://collections.gta.arch.ethz.ch/eas/partitions-inline/2/0/194000/194971/19f1760cb527ef076f469de91ff42d0e265e9128/video/mp4 "grp Simple Search Instructions") [Screencast, 00:01:10]
+* [Using Simple Search. Refining and Types](https://collections.gta.arch.ethz.ch/eas/partitions-inline/2/0/194000/194971/19f1760cb527ef076f469de91ff42d0e265e9128/video/mp4 "Using Simple Search. Refining and Types") [Screencast, 00:01:10]
+* Advances Search and Facetting Archival Collections [Screencast, pending]
+* SPARQL Quesries [Screencast, pending]
+
 
 
 ### Semantic Data for Architectural History 
