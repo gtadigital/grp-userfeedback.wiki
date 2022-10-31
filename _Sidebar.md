@@ -3,4 +3,4 @@
 _Using Simple Search. Refining and Types (Screencast, 00:01:10)_
 
 <img width="1041" alt="1-advanced-search" src="https://user-images.githubusercontent.com/30504518/198955499-9de145f8-83cf-48f7-98cc-6ea993df26a9.png">
-_Advanced Search and Facetting. Archival Collections_ _(Screencast pending)_
+_Advanced Search and Facetting. Archival Collections (Screencast pending)_
